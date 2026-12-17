@@ -361,5 +361,9 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:color-mix(in
   load();renderAll();
 })();
 </script>
-</body>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script></body>
 </html>
